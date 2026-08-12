@@ -1,0 +1,44 @@
+body {
+    background-color: rgb(124, 221, 243);
+    /*Cor do fundo */
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    /*Fonte que será utilizado, caso o navegador não tenha a fonte, ela escolherá a proxima*/
+    font-size: 25px;
+    /*Define o tamanho da fonte*/
+}
+
+h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    /*Fonte do h1*/
+    text-align: center;
+    /* alinha o texto na tela*/
+    
+}
+
+.formulario {
+
+    display: flex;
+    /*Aqui é onde tranforma o elemento numa caixa*/
+    flex-direction: column;
+    /*Aqui ele define para qual direção os elementos vão, como é coluna, vai ficar um em cima do outro. Sem isso ficaria um na frente do outro*/
+    gap: 20px;
+    /*Cria espaço entre os itens do Flexbox*/
+    width: 600px;
+    /*Largura da flexbox*/
+    margin: 0 auto;
+    /*o navegador distribui os espaços da lateral por igual, por isso sempre fica no centro.*/
+    background-color: rgb(142, 198, 211);
+    /*Cor de fundo, mas afetará apelas esse container*/
+}
+
+.campo {
+    display: flex;
+    /*Foi feito uma caixa dentro de outra caixa pra poder organiza-los*/
+    align-items: center;
+    /*Centralizar os itens*/
+}
+
+.campo label {
+    width: 350px;
+    /*Define a Largura do Label*/
+}

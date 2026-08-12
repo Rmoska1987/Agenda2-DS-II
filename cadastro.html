@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">     <!-- Define a codificação dos caracteres -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">     <!-- Faz a página se adaptar ao tamanho da tela -->
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">     <!-- Define compatibilidade com o Internet Explorer -->
+
+    <title>FORMULARIO POST</title>
+
+    <link rel="stylesheet" href="style.css">
+    <!-- Faz a ligação entre o HTML e o arquivo CSS -->
+
+</head>
+
+<body>
+
+    <h1>FICHA CADASTRAL</h1>
+
+    <form id="form1" name="form1" method="post" action="processaCadastro.php">    <!-- Formulario que envia os dados para o arquivo PHP utilizando o metodo POST -->
+
+        <div class="formulario">        <!-- Container principal utilizado para organizar o formulario -->
+
+            <div class="campo">
+                <label>Nome Completo:</label>
+                <input name="nome" type="text" placeholder="Nome Completo">
+            </div>            <!-- Campo para informar o nome completo -->
+
+            <div class="campo">
+                <label>Idade:</label>
+                <input name="idade" type="text" placeholder="Somente números">
+            </div>            <!-- Campo para informar a idade -->
+
+            <div class="campo">
+                <label>Profissão:</label>
+                <input name="profissao" type="text" placeholder="Digitar Profissão">
+            </div>            <!-- Campo para informar a profissao -->
+
+            <div class="campo">
+                <label>Salário:</label>
+                <input name="salario" type="text" placeholder="Somente número e virgula">
+            </div>            <!-- Campo para informar o salario pretendido -->
+
+            <div class="campo">
+                <label>Experiência anterior:</label>
+                <textarea name="experiencia" placeholder="Digite sua Experiência Profissional"></textarea>
+            </div>            <!-- Campo de texto longo para informar a experiencia profissional -->
+
+            <input name="Enviar" type="submit" value="Enviar via POST">             <!-- Botao utilizado para enviar os dados do formulario -->
+
+        </div>
+    </form>
+</body>
+</html>
